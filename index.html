@@ -167,6 +167,7 @@ gtag("config", "GT-NSKZVH4Z");
 </style>
 <style id="mission-layout">
 #mission {
+    padding-top: clamp(32px, 4vw, 56px) !important;
     padding-bottom: 16px !important;
 }
 #mission > .row_col_wrap_12 > .wpb_column:first-child,
@@ -186,8 +187,312 @@ gtag("config", "GT-NSKZVH4Z");
     padding: 0;
     margin: 0;
 }
-#mission p + p {
-    margin-top: 18px;
+</style>
+<style id="hero-layout">
+#siraaj-hero {
+    background: #111;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 0;
+}
+#siraaj-hero .hero-media,
+#siraaj-hero::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 70% 43%;
+    z-index: -2;
+}
+#siraaj-hero::before {
+    content: "";
+    display: block;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(0,0,0,.91), rgba(0,0,0,.67) 45%, rgba(0,0,0,.12) 80%),
+                linear-gradient(rgba(0,0,0,.55), transparent 30%, rgba(0,0,0,.28));
+}
+#siraaj-hero .hero-copy {
+    padding: 145px 8vw 85px;
+    min-height: clamp(660px, 90svh, 960px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    color: white;
+    font-family: Inter, sans-serif;
+}
+#siraaj-hero .hero-name {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font: 600 12px/1.5 Inter, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .23em;
+    color: #F0C456;
+}
+#siraaj-hero .hero-name::before {
+    content: "";
+    width: 42px;
+    height: 1px;
+    background: currentColor;
+}
+#siraaj-hero h1 {
+    margin: 24px 0;
+    font: 500 clamp(50px, 5.55vw, 104px)/1.02 Cormorant, Georgia, serif;
+    letter-spacing: -.035em;
+    color: white;
+    text-wrap: balance;
+}
+#siraaj-hero em { color: #F0C456; }
+#siraaj-hero p {
+    max-width: 32em;
+    font-size: clamp(17px, 1.32vw, 21px);
+    line-height: 1.6;
+    padding: 0;
+    text-wrap: balance;
+}
+#siraaj-hero .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 34px;
+}
+#siraaj-hero .hero-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0 28px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    font: 600 15px/1.4 Inter, sans-serif;
+}
+#siraaj-hero .hero-actions a:first-child {
+    color: #111;
+    background: #F0C456;
+    border-color: #F0C456;
+}
+#siraaj-hero .hero-actions a:hover { background: white; color: black; border-color: white; }
+#siraaj-hero .hero-actions a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+@media (max-width: 999px) {
+    #siraaj-hero .hero-copy { padding-inline: 6vw; }
+    #siraaj-hero p { max-width: 60vw; }
+    #siraaj-hero .hero-media { object-position: 82% center; }
+}
+@media (max-width: 650px) {
+    #siraaj-hero .hero-media { object-position: 92% top; height: 70%; }
+    #siraaj-hero::before {
+        background: linear-gradient(rgba(0,0,0,.54), rgba(0,0,0,.06) 21%, rgba(0,0,0,.76) 44%, #111 70%);
+    }
+    #siraaj-hero .hero-copy { padding-block: 32svh 48px; justify-content: flex-end; min-height: 95svh; }
+    #siraaj-hero h1 { font-size: clamp(39px, 11.8vw, 56px); margin: 16px 0; }
+    #siraaj-hero h1 br { display: none; }
+    #siraaj-hero p { max-width: 100%; font-size: 16px; }
+    #siraaj-hero .hero-actions { width: 100%; gap: 12px; margin-top: 24px; }
+    #siraaj-hero .hero-actions a { width: 100%; min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #siraaj-hero video { display: none; }
+    #siraaj-hero .hero-actions a { transition: none; }
+}
+</style>
+<style id="study-layout">
+#study {
+    --gold: #f0c456;
+    --space: clamp(40px, 5vw, 76px);
+    margin: auto;
+    max-width: 1100px;
+    padding-block: var(--space);
+    color: #171717;
+    font: 400 1rem/1.7 Inter, sans-serif;
+    scroll-margin-top: 108px;
+}
+#study :is(h2,h3,h4) {
+    color: inherit;
+    font: 500 clamp(36px, 3.5vw, 52px)/1.1 Cormorant, Georgia, serif;
+    letter-spacing: -.025em;
+    margin: 0 0 18px;
+}
+#study h2 { font-size: clamp(40px, 4.6vw, 62px); }
+#study h4 { font-size: clamp(30px, 3vw, 38px); margin-bottom: 12px; }
+#study p { margin: 0; padding: 0; text-wrap: pretty; max-width: 72ch; }
+#study p + p { margin-top: 16px; }
+#study .study-intro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space);
+    align-items: center;
+    margin-bottom: var(--space);
+}
+#study .study-intro h2 { font-size: clamp(40px, 4.4vw, 56px); }
+#study .study-intro img {
+    --offset: clamp(8px, 1vw, 12px);
+    display: block;
+    width: calc(100% - var(--offset));
+    height: auto;
+    margin: 0 var(--offset) var(--offset) 0;
+    box-shadow: var(--offset) var(--offset) 0 -2px white,
+                var(--offset) var(--offset) 0 var(--gold);
+}
+#study .study-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .19em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+#study .study-label::before {
+    content: "";
+    width: 32px;
+    height: 2px;
+    background: var(--gold);
+}
+#study #programs, #study #catalog-heading, #study .academic { scroll-margin-top: 110px; }
+#study #programs { border-top: 1px solid var(--gold); padding-top: 32px; }
+#study #programs h4 { margin: 26px 0 8px; }
+#study .subjects {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 26px 28px;
+    margin: 22px 0 0;
+}
+#study .curriculum-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 14px 18px;
+    margin: 16px 0 0;
+    padding: 0;
+}
+#study .curriculum-grid li {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 24px 8px 14px;
+    background: #fdfaf2;
+    border: 1px solid #d6bb78;
+    border-radius: 50% 50% 0 0 / 28px 28px 0 0;
+    font: 600 clamp(20px, 1.8vw, 23px)/1.15 Cormorant, Georgia, serif;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+}
+@media (max-width: 960px) {
+    #study .curriculum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
+@media (max-width: 350px) {
+    #study .curriculum-grid { grid-template-columns: 1fr; gap: 8px; }
+}
+#study .subjects div {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 2;
+    gap: 7px;
+    border-top: 1px solid var(--gold);
+    padding-top: 14px;
+}
+#study .subjects dt {
+    font: 600 25px/1.12 Cormorant, Georgia, serif;
+    letter-spacing: -.02em;
+}
+#study .subjects dd, #study .note {
+    padding: 0;
+    margin: 0;
+    color: #41403d;
+    font-size: 15px;
+    line-height: 1.55;
+}
+#study .note { margin-top: 24px; max-width: 84ch; }
+#study .academic {
+    margin-block: clamp(28px, 3vw, 44px) var(--space);
+    padding-block: clamp(30px, 3vw, 48px);
+    background: #faf7ef;
+    box-shadow: 0 0 0 100vmax #faf7ef;
+    clip-path: inset(0 -100vmax);
+}
+#study .academic h3 { text-wrap: balance; }
+#study .academic em { font-weight: 500; }
+#study .academic-overview {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+#study .calendar { width: min(100%, 245px); margin: auto; display: block; }
+#study .calendar text { font: 600 28px Cormorant, Georgia, serif; }
+@media (max-width: 1120px) {
+    #study .subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+    #study .study-intro, #study .academic-overview { grid-template-columns: 1fr; gap: 24px; }
+    #study .calendar { width: 240px; }
+}
+@media (max-width: 600px) {
+    #study .subjects { grid-template-columns: 1fr; gap: 18px; }
+    #study .subjects div { padding-top: 12px; }
+}
+#study .elective-summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 18px 36px;
+    align-items: center;
+    margin-top: 24px;
+    padding: clamp(18px, 2vw, 30px);
+    background: #faf7ef;
+    border-inline-start: 2px solid var(--gold);
+}
+#study #programs .elective-summary h4 { margin-top: 0; }
+@media (max-width: 900px) {
+    #study .elective-summary { grid-template-columns: 1fr; justify-items: start; }
+    #study .academic-overview { gap: 12px; }
+}
+#study .catalog-heading { display: flex; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
+#study .catalog-heading div { flex: 1 1 460px; }
+#study .catalog-jump, #study .catalog-download {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: #111;
+    border-radius: 32px;
+    padding: 15px 24px;
+    font: 600 15px/1.45 Inter, sans-serif;
+    text-align: center;
+    transition: none;
+}
+#study .catalog-jump:hover, #study .catalog-download:hover { background: #111; color: white; }
+#study .catalog-download svg { flex-shrink: 0; }
+#study .catalog-viewer {
+    max-width: 834px;
+    margin: 28px auto 12px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+#study iframe {
+    display: block;
+    width: 100%;
+    height: clamp(420px, 68svh, 700px);
+    border: 0;
+}
+#study .catalog-link { display: block; width: fit-content; margin-inline: auto; color: inherit; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+#study a:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
+@media (max-width: 600px) {
+    /* Leave a readable gutter inside the published document's 1-inch margins. */
+    #study iframe {
+        max-width: none;
+        width: calc(100% + 144px);
+        margin-inline: -72px;
+    }
+}
+@media (max-width: 760px) {
+    #study .catalog-download { width: 100%; padding-inline: 12px; font-size: 14px; }
 }
 </style>
 </head><body class="home wp-singular page-template-default page page-id-337 wp-theme-salient material wpb-js-composer js-comp-ver-7.6 vc_responsive" data-footer-reveal="false" data-footer-reveal-shadow="none" data-header-format="default" data-body-border="off" data-boxed-style="" data-header-breakpoint="1050" data-dropdown-style="minimal" data-cae="easeOutQuart" data-cad="1500" data-megamenu-width="full-width" data-aie="none" data-ls="fancybox" data-apte="standard" data-hhun="1" data-fancy-form-rcs="1" data-form-style="minimal" data-form-submit="regular" data-is="minimal" data-button-style="rounded" data-user-account-button="false" data-flex-cols="true" data-col-gap="60px" data-header-inherit-rc="false" data-header-search="false" data-animated-anchors="true" data-ajax-transitions="false" data-full-width-header="true" data-slide-out-widget-area="true" data-slide-out-widget-area-style="fullscreen-inline-images" data-user-set-ocm="1" data-loading-animation="none" data-bg-header="true" data-responsive="1" data-ext-responsive="true" data-ext-padding="100" data-header-resize="0" data-header-color="custom" data-cart="false" data-remove-m-parallax="" data-remove-m-video-bgs="1" data-m-animate="1" data-force-header-trans-color="light" data-smooth-scrolling="0" data-permanent-transparent="false" >
@@ -283,31 +588,43 @@ gtag("config", "GT-NSKZVH4Z");
 	<div class="container main-content" role="main">
 		<div class="row">
 			
-		<div id="fws_6a9c47b57cef2"  data-column-margin="default" data-midnight="light"  class="wpb_row vc_row-fluid vc_row top-level full-width-content vc_row-o-full-height vc_row-o-columns-middle vc_row-o-equal-height vc_row-flex vc_row-o-content-top  zindex-set mobile-disable-bg-image-animation right_padding_8pct left_padding_8pct nectar-overflow-hidden"  style="padding-top: 0px; padding-bottom: 0px;  z-index: 100;"><div class="row-bg-wrap" data-bg-animation="fade-in" data-bg-animation-delay="" data-bg-overlay="true"><div class="inner-wrap row-bg-layer using-image" style="background-color: #2b323a;" ><div class="row-bg viewport-desktop using-image using-bg-color"  style="background-position: center center; background-repeat: no-repeat; background-color: #2b323a; " data-nectar-img-src="wp-content/uploads/2026/08/siraaj_cover.jpg"></div></div><div class="row-bg-overlay row-bg-layer" style="background-color:rgba(0,0,0,0.78);  opacity: 0.8; "></div></div><div class="row_col_wrap_12 col span_12 light left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col no-extra-padding column_position_static el_spacing_0px inherit_tablet inherit_phone "  data-padding-pos="top-bottom" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				<div id="fws_6a9c47b57ef27" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  right_padding_13vw left_padding_13vw"  style=" z-index: 10;"><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column centered-text no-extra-padding inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-		<div class="wpb_wrapper">
-			<div class="nectar-split-heading  font_size_9vw font_size_tablet_10vw font_size_phone_15vw font_line_height_1-1 " data-align="left" data-m-align="inherit" data-text-effect="letter-reveal-bottom" data-animation-type="line-reveal-by-space" data-animation-delay="150" data-animation-offset="" data-m-rm-animation="true" data-stagger="true" data-custom-font-size="true" style="font-size: 9vw; line-height: 9.9vw;"><h1 style=" color: #ffffff;">Siraaj Institute</h1></div>
-		</div> 
-	</div>
-	</div> 
-</div></div><div id="fws_6a9c47b57f165" data-midnight="" data-column-margin="default" class="wpb_row vc_row-fluid vc_row inner_row  min_width_desktop_175px row_position_absolute bottom_position_desktop_0px left_position_desktop_50pct translate_y_55pct translate_x_-50pct"  style=" z-index: 100;"><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column has-animation padding-2-percent inherit_tablet inherit_phone mobile-disable-entrance-animation "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="600" data-animation-offset="100%" >
-		<div class="vc_column-inner" ><a class="column-link" target="_self" href="#intro"></a>
-		<div class="wpb_wrapper">
-			
-		</div> 
-	</div>
-	</div> 
-</div></div>
-			</div> 
-		</div>
-	</div> 
-</div></div>
+        <section id="siraaj-hero" class="wpb_row vc_row-fluid vc_row top-level full-width-content" data-midnight="light" aria-labelledby="hero-title">
+            <img class="hero-media" src="wp-content/uploads/2026/08/773156090_17951687562250630_8132550834598832785_n.jpg" alt="" fetchpriority="high">
+            <!-- Add the future footage URL to data-src. The photo stays behind the video. -->
+            <video class="hero-media" data-src="" autoplay muted loop playsinline preload="none" aria-hidden="true"></video>
+            <div class="row_col_wrap_12 col span_12 light left">
+                <div class="hero-copy">
+                    <span class="hero-name">Siraaj Institute</span>
+                    <h1 id="hero-title">Cultivating Knowledge, <br>Faith, and <em>Community.</em></h1>
+                    <p>Making sacred Islamic knowledge accessible to individuals and families at every stage of life.</p>
+                    <div class="hero-actions">
+                        <a href="#study">Explore Our Programs</a>
+                        <a href="#register">Register Now</a>
+                    </div>
+                </div>
+            </div>
+            <script>
+            (() => {
+                const video = document.querySelector('#siraaj-hero video');
+                const motion = matchMedia('(prefers-reduced-motion: reduce)');
+                // Let native anchors bypass the theme's animated scroll when motion is reduced.
+                document.querySelector('#siraaj-hero .hero-actions').addEventListener('click', event => {
+                    if (motion.matches) event.stopPropagation();
+                });
+                if (!video.dataset.src) return;
+                function syncVideo() {
+                    if (motion.matches) {
+                        video.pause();
+                    } else {
+                        if (!video.src) video.src = video.dataset.src;
+                        video.play().catch(() => { video.hidden = true; });
+                    }
+                }
+                motion.addEventListener('change', syncVideo);
+                syncVideo();
+            })();
+            </script>
+        </section>
 		<div id="mission"  data-column-margin="default" data-midnight="dark" data-top-percent="6%" data-bottom-percent="6%"  class="wpb_row vc_row-fluid vc_row full-width-content vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  reverse_columns_column_tablet reverse_columns_column_phone top_padding_phone_20pct right_padding_tablet_8pct left_padding_tablet_8pct"  style="padding-top: calc(100vw * 0.06); padding-bottom: calc(100vw * 0.06); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col padding-8-percent no-extra-padding_tablet no-extra-padding_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
@@ -320,13 +637,11 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
-				<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-15px badge-style-line" style="margin-bottom: 10px; margin-left: -25px;"><div class="nectar-badge__inner">Our Mission</div></div><div class="nectar-split-heading  font_size_2vw " data-align="default" data-m-align="inherit" data-text-effect="default" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 2vw; line-height: 2.2vw;"><h2 style=" color: #000000;">Education, Enlightenment, Engagement</h2></div><div id="fws_6a9c47b57f52b" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  "  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
+				<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-15px badge-style-line" style="margin-bottom: 10px; margin-left: -25px;"><div class="nectar-badge__inner">ABOUT SIRAAJ</div></div><div class="nectar-split-heading  font_size_2vw " data-align="default" data-m-align="inherit" data-text-effect="default" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 2vw; line-height: 2.2vw;"><h2 style=" color: #000000;">Education, Enlightenment, Engagement</h2></div><div id="fws_6a9c47b57f52b" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  "  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column has-animation no-extra-padding el_spacing_0px inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-split-heading  font_size_1-1vw font_size_tablet_18px font_size_phone_16px font_line_height_1-7 " data-align="center" data-m-align="center" data-text-effect="none" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 1.1vw; line-height: 1.21vw;"><p>Siraaj Institute is an Islamic educational institute dedicated to making sacred knowledge accessible to all members of the greater Columbus community, including youth, college students, working professionals, and families.</p>
-                <p>Through our part-time seminary, educational intensives, seminars, and community programs, we provide opportunities for individuals at every stage of life to build a strong foundation in the Islamic sciences, deepen their understanding of Islam, and apply its teachings to their daily lives.</p>
-                <p>Our mission is to cultivate a community grounded in sacred knowledge, spiritual growth, and meaningful engagement with the world around us.</p></div>
+			<div class="nectar-split-heading  font_size_1-1vw font_size_tablet_18px font_size_phone_16px font_line_height_1-7 " data-align="center" data-m-align="center" data-text-effect="none" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 1.1vw; line-height: 1.21vw;"><p>Siraaj Institute is an Islamic educational institution dedicated to making sacred knowledge accessible to the greater Columbus community. Through our part-time seminary, educational intensives, seminars, and community programs, we serve youth, college students, working professionals, and families, fostering a community grounded in knowledge, faith, and spiritual growth.</p></div>
 		</div> 
 	</div>
 	</div> 
@@ -343,94 +658,82 @@ gtag("config", "GT-NSKZVH4Z");
 		</div>
 	</div> 
 </div></div>
-		<div id="study"  data-column-margin="none" data-midnight="dark" data-top-percent="4%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_20pct bottom_padding_tablet_8pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.04); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
-	<div  class="vc_col-sm-8 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				<div id="fws_6a9c47b57f7fb" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  right_padding_10pct right_padding_tablet_5pct right_padding_phone_3pct"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding el_spacing_0px inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-		<div class="wpb_wrapper">
-			<div class="nectar-responsive-text font_size_max_50px font_size_desktop_3vw font_size_tablet_4vw font_size_phone_6vw font_line_height_1-2 nectar-link-underline-effect"><h1>Program of Study</h1>
-</div><div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">Fall &amp; Spring</div></div>
-		</div> 
-	</div>
-	</div> 
-</div></div><div id="fws_6a9c47b57f9ea" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-		<div class="wpb_wrapper">
-			<div class="divider-wrap" data-alignment="default"><div style="margin-top: 22.5px; height: 1px; margin-bottom: 22.5px;" data-width="100%" data-animate="yes" data-animation-delay="" data-color="black" class="divider-border"></div></div>
-		</div> 
-	</div>
-	</div> 
-</div></div><div id="fws_6a9c47b57fb49" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row vc_row-o-equal-height vc_row-flex vc_row-o-content-middle"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 vc_col-xs-10 wpb_column column_container vc_column_container col child_column has-animation padding-5-percent el_spacing_10px inherit_tablet inherit_phone "   data-padding-pos="right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
-		<div class="vc_column-inner" >
-		<div class="wpb_wrapper">
-			
-<div class="wpb_text_column wpb_content_element " >
-	<div class="wpb_wrapper">
-		<p>Graduate from the Part-Time Seminary by completing 8 core credits, 8 elective credits. The seminary may be completed in a minimum of two years across four semesters. Students will also have the option to go at their own pace and complete it over a longer period.</p>
-	</div>
-</div>
+        <section id="study" aria-labelledby="seminary-heading">
+            <div class="study-intro">
+                <div>
+                    <p class="study-label">Program of Study</p>
+                    <h2 id="seminary-heading">Part-Time Seminary</h2>
+                    <p>Siraaj Institute bridges the gap between casual Islamic lectures and traditional seminary education through a structured, accessible part-time program.</p>
+                    <p>Rooted in the Islamic scholarly tradition, our curriculum combines essential Islamic knowledge, spiritual development, and the practical application of faith in everyday life.</p>
+                </div>
+                <img src="wp-content/uploads/2026/08/775245305_17951687553250630_3492573373264142947_n.jpg" width="1364" height="908" alt="A full Siraaj classroom facing an instructor and projected lesson" loading="lazy">
+            </div>
 
+            <section id="programs" aria-labelledby="curriculum-heading">
+                <h3 id="curriculum-heading">Our Curriculum</h3>
+                <p>A foundation in the traditional Islamic sciences, complemented by a rotating selection of electives. Each semester typically offers two core courses and two electives.</p>
+                <h4>Core Studies</h4>
+                <ul class="curriculum-grid">
+                    <li>Origins of Fiqh</li>
+                    <li>Fiqh of Worship</li>
+                    <li>Fiqh of Dealings</li>
+                    <li>Aqidah</li>
+                    <li>Makkan Seerah</li>
+                    <li>Madinan Seerah</li>
+                    <li>Qur'an &amp; Hadith Sciences</li>
+                    <li>Contemporary Discourses</li>
+                </ul>
+                <div class="elective-summary">
+                    <div>
+                        <h4>Elective Studies</h4>
+                        <p>A diverse and evolving selection of courses exploring Qur'an and Hadith, character and spirituality, Islamic law, history, and contemporary issues.</p>
+                    </div>
+                    <a class="catalog-jump" href="#catalog-heading">View Academic Catalog</a>
+                </div>
+            </section>
 
+            <section class="academic" id="learning-pathway" aria-labelledby="academic-heading">
+                <div class="academic-overview">
+                    <div>
+                        <h3 id="academic-heading">Sacred Knowledge <em>at Your Own Pace</em></h3>
+                        <p>Pursue a structured Islamic education alongside your personal, academic, and professional commitments. Earn your Siraaj Institute certificate in as little as two years, with the flexibility to progress at your own pace.</p>
+                    </div>
+                    <svg class="calendar" viewBox="0 0 300 208" role="img" aria-label="Repeating academic cycle of Fall, Spring, and Summer">
+                        <ellipse cx="150" cy="104" rx="114" ry="76" fill="none" stroke="#F0C456" stroke-width="2"/>
+                        <g text-anchor="middle" stroke="#faf7ef" stroke-width="14" paint-order="stroke">
+                            <text x="150" y="37">Fall</text>
+                            <text x="242" y="158">Spring</text>
+                            <text x="58" y="158">Summer</text>
+                        </g>
+                    </svg>
+                </div>
+                <dl class="subjects">
+                    <div><dt>Begin Any Semester</dt><dd>Start in Fall, Spring, or Summer.</dd></div>
+                    <div><dt>Flexible Course Load</dt><dd>Enroll in one or multiple courses.</dd></div>
+                    <div><dt>Rotating Curriculum</dt><dd>Explore recurring core subjects and evolving electives.</dd></div>
+                    <div><dt>Certificate Pathway</dt><dd>Complete eight core and eight elective credits.</dd></div>
+                </dl>
+            </section>
 
-
-		</div> 
-	</div>
-	</div> 
-</div></div><div id="fws_6a9c47b57fcc2" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-		<div class="wpb_wrapper">
-			<div class="divider-wrap" data-alignment="default"><div style="margin-top: 22.5px; height: 1px; margin-bottom: 22.5px;" data-width="100%" data-animate="yes" data-animation-delay="" data-color="black" class="divider-border"></div></div>
-		</div> 
-	</div>
-	</div> 
-</div></div>
-			</div> 
-		</div>
-	</div> 
-
-	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				<div class="img-with-aniamtion-wrap " data-max-width="100%" data-max-width-mobile="default" data-shadow="none" data-animation="none" >
-      <div class="inner">
-        <div class="hover-wrap"> 
-          <div class="hover-wrap-inner">
-            <a href="wp-content/uploads/2026/08/ProgramOfStudy.png" class="pp ">
-              <img fetchpriority="high" decoding="async" class="img-with-animation skip-lazy nectar-lazy" data-delay="0" height="1254" width="1254" data-animation="none" data-nectar-img-src="./wp-content/uploads/2026/08/ProgramOfStudy.png" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201254%201254'%2F%3E" alt="" data-nectar-img-srcset="./wp-content/uploads/2026/08/ProgramOfStudy.png 1254w, ./wp-content/uploads/2026/08/ProgramOfStudy-300x300.png 300w, ./wp-content/uploads/2026/08/ProgramOfStudy-1024x1024.png 1024w, ./wp-content/uploads/2026/08/ProgramOfStudy-150x150.png 150w, ./wp-content/uploads/2026/08/ProgramOfStudy-768x768.png 768w, ./wp-content/uploads/2026/08/ProgramOfStudy-140x140.png 140w, ./wp-content/uploads/2026/08/ProgramOfStudy-100x100.png 100w, ./wp-content/uploads/2026/08/ProgramOfStudy-500x500.png 500w, ./wp-content/uploads/2026/08/ProgramOfStudy-350x350.png 350w, ./wp-content/uploads/2026/08/ProgramOfStudy-1000x1000.png 1000w, ./wp-content/uploads/2026/08/ProgramOfStudy-800x800.png 800w" sizes="(max-width: 1254px) 100vw, 1254px" />
-            </a>
-          </div>
-        </div>
-      </div>
-      </div>
-			</div> 
-		</div>
-	</div> 
-</div></div>
-		<div id="programs"  data-column-margin="default" data-midnight="dark" data-top-percent="4%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-content vc_row-o-equal-height vc_row-flex vc_row-o-content-top  right_padding_8pct left_padding_8pct nectar-overflow-hidden top_padding_tablet_15pct bottom_padding_tablet_15pct"  style="padding-top: calc(100vw * 0.04); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
-	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				<div class="nectar-flickity not-initialized nectar-carousel tb-spacing-0 vertical-alignment-bottom " data-indicator-blur="true" data-indicator-style="solid_bg" data-indicator-bg="#f0c456" data-indicator-icon="#ffffff" data-indicator-text="Drag" data-centered-cells="true" data-pause-on-hover="" data-touch-icon-color="default" data-control-color="default" data-overflow="visible" data-r-bottom-total="true" data-drag-scale="true" data-wrap="wrap" data-spacing="10px" data-controls="touch_total" data-pagination-alignment="default" data-adaptive-height="" data-border-radius="none" data-column-border="" data-column-padding="0" data-format="default" data-autoplay="" data-autoplay-dur="5000" data-control-style="material_pagination" data-desktop-columns="3" data-small-desktop-columns="2" data-tablet-columns="2" data-phone-columns="1" data-column-color=""><div class="flickity-viewport"> <div class="flickity-slider"><div class="cell "><div class="inner-wrap-outer"><div class="inner-wrap" ><div class="nectar-fancy-box using-img  min_height_tablet_550px hover_o_opacity_0-4 o_opacity_0-9 hover_color_000000 icon_position_top disable-hover-movement " data-n-parallax-bg="true" data-parallax-speed="subtle" style="min-height: 75vh" data-style="hover_desc" data-border-radius="default" data-animation="" data-bg-animation="none" data-border="" data-delay="" data-alignment="left" data-color="accent-color" ><div class="parallax-layer"><div class="box-bg"  data-nectar-img-src="wp-content/uploads/2024/06/pexels-sora-shimazaki-5669619-scaled.jpg"></div></div><div class="inner"><div class="heading-wrap">
-<h3><span style="color: #f0c456">Fiqh</span></h3>
-<p><span style="color: #ffffff">In-depth exploration of Islamic jurisprudence, laws, and ethical principles.</span></div></div>   </div></div></div></div><div class="cell "><div class="inner-wrap-outer"><div class="inner-wrap" ><div class="nectar-fancy-box using-img  min_height_tablet_550px hover_o_opacity_0-4 o_opacity_0-9 hover_color_000000 icon_position_top disable-hover-movement " data-n-parallax-bg="true" data-parallax-speed="subtle" style="min-height: 75vh" data-style="hover_desc" data-border-radius="default" data-animation="" data-bg-animation="none" data-border="" data-delay="" data-alignment="left" data-color="accent-color" ><div class="parallax-layer"><div class="box-bg"  data-nectar-img-src="wp-content/uploads/2024/06/Hadith_Books.jpg"></div></div><div class="inner"><div class="heading-wrap">
-<h3><span style="color: #f0c456">Hadith</span></h3>
-<p><span style="color: #ffffff">Learn about the sayings and traditions of Prophet Muhammad ﷺ.</span></div></div>   </div></div></div></div><div class="cell "><div class="inner-wrap-outer"><div class="inner-wrap" ><div class="nectar-fancy-box using-img  min_height_tablet_550px hover_o_opacity_0-4 o_opacity_0-9 hover_color_000000 icon_position_top disable-hover-movement " data-n-parallax-bg="true" data-parallax-speed="subtle" style="min-height: 75vh" data-style="hover_desc" data-border-radius="default" data-animation="" data-bg-animation="none" data-border="" data-delay="" data-alignment="left" data-color="accent-color" ><div class="parallax-layer"><div class="box-bg"  data-nectar-img-src="wp-content/uploads/2024/06/bentuk-tafsir-quran.webp"></div></div><div class="inner"><div class="heading-wrap">
-<h3><span style="color: #f0c456">Tafsir</span></h3>
-<p><span style="color: #ffffff">Explore the interpretations and meanings of the Quranic verses.</span></div></div>   </div></div></div></div><div class="cell "><div class="inner-wrap-outer"><div class="inner-wrap" ><div class="nectar-fancy-box using-img  min_height_tablet_550px hover_o_opacity_0-4 o_opacity_0-9 hover_color_000000 icon_position_top disable-hover-movement " data-n-parallax-bg="true" data-parallax-speed="subtle" style="min-height: 75vh" data-style="hover_desc" data-border-radius="default" data-animation="" data-bg-animation="none" data-border="" data-delay="" data-alignment="left" data-color="accent-color" ><div class="parallax-layer"><div class="box-bg"  data-nectar-img-src="wp-content/uploads/2024/06/pexels-spencer-4388167-scaled.jpg"></div></div><div class="inner"><div class="heading-wrap">
-<h3><span style="color: #f0c456">History</span></h3>
-<p><span style="color: #ffffff">Examination of Seerah, Islamic history, significant events, and influential figures.</span></div></div>   </div></div></div></div><div class="cell "><div class="inner-wrap-outer"><div class="inner-wrap" ><div class="nectar-fancy-box using-img  min_height_tablet_550px hover_o_opacity_0-4 o_opacity_0-9 hover_color_000000 icon_position_top disable-hover-movement " data-n-parallax-bg="true" data-parallax-speed="subtle" style="min-height: 75vh" data-style="hover_desc" data-border-radius="default" data-animation="" data-bg-animation="none" data-border="" data-delay="" data-alignment="left" data-color="accent-color" ><div class="parallax-layer"><div class="box-bg"  data-nectar-img-src="wp-content/uploads/2024/06/pexels-saad-alkot-419901137-20644685-scaled.jpg"></div></div><div class="inner"><div class="heading-wrap">
-<h3><span style="color: #f0c456">Tazkiyah</span></h3>
-<p><span style="color: #ffffff">Learning spiritual purification and self-improvement in Islam.</span></div></div>   </div></div></div></div></div></div></div>
-			</div> 
-		</div>
-	</div> 
-</div></div>
+            <section class="catalog" aria-labelledby="catalog-heading">
+                <div class="catalog-heading">
+                    <div>
+                        <h3 id="catalog-heading">Academic Catalog</h3>
+                        <p>Explore our academic catalog for detailed information about the curriculum, course offerings, academic structure, and program requirements.</p>
+                    </div>
+                    <a class="catalog-download" href="https://docs.google.com/document/d/1O5-i-VHAkqDc2Hr9bKd907SpDKImAKXoXzO06_ychY8/export?format=pdf">
+                        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>
+                        </svg>
+                        Download Academic Catalog (PDF)
+                    </a>
+                </div>
+                <div class="catalog-viewer">
+                    <iframe title="Siraaj Institute Academic Catalog" loading="lazy" src="https://docs.google.com/document/d/e/2PACX-1vRY1Ge9I7WrBEDaX7lIeMbr-baHK29Obh7Jz_0Je1u__nB-VRn5294mp4DAz0lmUbJgqS0qRgeQbU5F/pub?embedded=true"></iframe>
+                </div>
+                <a class="catalog-link" href="https://docs.google.com/document/d/e/2PACX-1vRY1Ge9I7WrBEDaX7lIeMbr-baHK29Obh7Jz_0Je1u__nB-VRn5294mp4DAz0lmUbJgqS0qRgeQbU5F/pub" target="_blank" rel="noopener">Open the published catalog in a new tab</a>
+            </section>
+        </section>
 		<div id="spring"  data-column-margin="none" data-midnight="dark" data-top-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_20pct bottom_padding_tablet_8pct bottom_padding_phone_0pct"  style="padding-top: calc(100vw * 0.04); padding-bottom: 0px; "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
