@@ -1,0 +1,284 @@
+#siraaj-hero {
+    background: #111;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 0;
+}
+#siraaj-hero .hero-media,
+#siraaj-hero::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 70% 43%;
+    z-index: -2;
+}
+#siraaj-hero::before {
+    content: "";
+    display: block;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(0,0,0,.91), rgba(0,0,0,.67) 45%, rgba(0,0,0,.12) 80%),
+                linear-gradient(rgba(0,0,0,.55), transparent 30%, rgba(0,0,0,.28));
+}
+#siraaj-hero .hero-copy {
+    padding: 145px 8vw 85px;
+    min-height: clamp(660px, 90svh, 960px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    color: white;
+    font-family: Inter, sans-serif;
+}
+#siraaj-hero .hero-name {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font: 600 12px/1.5 Inter, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .23em;
+    color: #F0C456;
+}
+#siraaj-hero .hero-name::before {
+    content: "";
+    width: 42px;
+    height: 1px;
+    background: currentColor;
+}
+#siraaj-hero h1 {
+    margin: 24px 0;
+    font: 500 clamp(50px, 5.55vw, 104px)/1.02 Cormorant, Georgia, serif;
+    letter-spacing: -.035em;
+    color: white;
+    text-wrap: balance;
+}
+#siraaj-hero em { color: #F0C456; }
+#siraaj-hero p {
+    max-width: 32em;
+    font-size: clamp(17px, 1.32vw, 21px);
+    line-height: 1.6;
+    padding: 0;
+    text-wrap: balance;
+}
+#siraaj-hero .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 34px;
+}
+#siraaj-hero .hero-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0 28px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    font: 600 15px/1.4 Inter, sans-serif;
+}
+#siraaj-hero .hero-actions a:first-child {
+    color: #111;
+    background: #F0C456;
+    border-color: #F0C456;
+}
+#siraaj-hero .hero-actions a:hover { background: white; color: black; border-color: white; }
+#siraaj-hero .hero-actions a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+@media (max-width: 999px) {
+    #siraaj-hero .hero-copy { padding-inline: 6vw; }
+    #siraaj-hero p { max-width: 60vw; }
+    #siraaj-hero .hero-media { object-position: 82% center; }
+}
+@media (max-width: 650px) {
+    #siraaj-hero .hero-media { object-position: 92% top; height: 70%; }
+    #siraaj-hero::before {
+        background: linear-gradient(rgba(0,0,0,.54), rgba(0,0,0,.06) 21%, rgba(0,0,0,.76) 44%, #111 70%);
+    }
+    #siraaj-hero .hero-copy { padding-block: 32svh 48px; justify-content: flex-end; min-height: 95svh; }
+    #siraaj-hero h1 { font-size: clamp(39px, 11.8vw, 56px); margin: 16px 0; }
+    #siraaj-hero h1 br { display: none; }
+    #siraaj-hero p { max-width: 100%; font-size: 16px; }
+    #siraaj-hero .hero-actions { width: 100%; gap: 12px; margin-top: 24px; }
+    #siraaj-hero .hero-actions a { width: 100%; min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #siraaj-hero video { display: none; }
+    #siraaj-hero .hero-actions a { transition: none; }
+}
+#semester-timing-note {
+    padding-block: 24px 0 !important;
+}
+#semester-timing-note .bottom_margin_tablet_10pct {
+    margin-bottom: 0 !important;
+}
+#register {
+    clear: both;
+    scroll-margin-top: 110px;
+    max-width: 960px;
+    margin-inline: auto;
+    padding-block: clamp(24px, 3vw, 48px);
+}
+#registration-title {
+    font-size: clamp(30px, 3vw, 50px);
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 24px;
+}
+#registration-title::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    margin: 14px auto 0;
+    border-bottom: 2px solid #f0c456;
+}
+
+.semester-courses .nectar-highlighted-text em {
+    display: inline;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    overflow-wrap: anywhere;
+}
+.semester-courses .nectar-badge + .wpb_text_column {
+    /* Match the timing badge’s 1px line and 10px gap. */
+    padding-left: 11px !important;
+}
+@media (min-width: 1000px) {
+    .semester-courses .stacked-course-divider {
+        display: none;
+    }
+    /* Share course and divider rows through the theme's column wrappers. */
+    .semester-courses.vc_row > .row_col_wrap_12 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .semester-courses > .row_col_wrap_12 > .wpb_column,
+    .semester-courses > .row_col_wrap_12 > .wpb_column > .vc_column-inner,
+    .semester-courses > .row_col_wrap_12 > .wpb_column > .vc_column-inner > .wpb_wrapper {
+        display: grid !important;
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+        width: 100%;
+        align-items: start;
+    }
+}
+@media (max-width: 999px) {
+    #spring {
+        padding-bottom: 0 !important;
+    }
+    #spring > .row_col_wrap_12 > .wpb_column {
+        margin-bottom: 0 !important;
+    }
+    .semester-courses .vc_col-sm-6:first-child {
+        margin-bottom: 0 !important;
+    }
+    .semester-courses.vc_row {
+        padding-block: 0 !important;
+    }
+    .semester-courses .wpb_column > .vc_column-inner {
+        padding-right: 0 !important;
+    }
+    .semester-courses .child_column {
+        width: 100% !important;
+    }
+}
+
+#siraaj-hero { position: relative; }
+#siraaj-hero p { margin: 0; }
+.highlights {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: var(--space);
+}
+.offerings { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 22px; }
+.offerings h3 { font-size: clamp(25px, 2vw, 30px); }
+.offerings p { margin-top: 12px; font-size: 15px; line-height: 1.6; }
+.preview {
+    background: #f7f3e9;
+    padding-block: clamp(30px, 3vw, 44px);
+    text-align: center;
+}
+.portraits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 960px;
+    gap: 16px;
+    margin-block: 26px;
+}
+.portraits figure > span {
+    display: block;
+    width: min(100%, 216px);
+    aspect-ratio: 9 / 10;
+    margin: 0 auto 14px;
+    overflow: hidden;
+    border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+    outline: 1px solid var(--gold);
+    outline-offset: 3px;
+}
+.portraits img { width: 100%; height: 100%; object-fit: cover; object-position: 58% center; }
+.portraits figure:nth-child(2) img { transform: scale(1.12); transform-origin: center 26%; }
+.portraits figure:last-child img { transform: scale(1.18); transform-origin: 65% top; }
+.portraits figcaption { font-size: clamp(21px, 1.75vw, 26px); text-wrap: balance; }
+.faculty-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 23px;
+    border: 1px solid var(--gold);
+    border-radius: 32px;
+    font-size: 15px;
+    font-weight: 500;
+}
+.faculty-link:hover { background: var(--gold); }
+.faculty-link span { font-size: 19px; line-height: 1; }
+@media (max-width: 700px) {
+    .portraits { grid-template-columns: 1fr; max-width: 370px; gap: 20px; }
+    .portraits figure {
+        display: grid;
+        grid-template-columns: clamp(88px, 26vw, 116px) 1fr;
+        align-items: center;
+        gap: 24px;
+        text-align: left;
+    }
+    .portraits figure > span { margin: 0; }
+}
+
+/* Keep the exported semester layout independent of the WordPress theme runtime. */
+.semester-wrap { width: min(88%, 1240px); margin: auto; font: 400 16px/28px Inter, sans-serif; }
+#spring { padding-top: var(--space) !important; }
+#fall { font-size: min(3vw, 50px); line-height: 1.2; }
+.divider-border { background: #191614; }
+@media (min-width: 1000px) {
+    .semester-courses > .row_col_wrap_12 > .wpb_column,
+    #spring > .row_col_wrap_12 > .wpb_column { padding-right: 15%; }
+    #spring .divider-wrap { margin-right: 10%; }
+}
+.semester-courses h3 { font: 500 clamp(24px, 2vw, 36px)/1.1 Cormorant, Georgia, serif; margin-bottom: 10px; }
+.semester-courses em {
+    background: linear-gradient(to right, var(--gold), white) left bottom / 100% 85% no-repeat;
+    font-style: normal;
+}
+.semester-wrap .nectar-badge__inner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: 600 13px/1 Inter, sans-serif;
+    letter-spacing: .1em;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+.semester-wrap .nectar-badge__inner::before { content: ""; width: 1px; height: 1em; background: currentColor; }
+.semester-wrap .syllabus { font: 400 13px/25px Inter, sans-serif; }
+#semester-timing-note p { text-align: center; font-size: 14px; }
+#register iframe { max-width: 100%; }
+@media (max-width: 999px) {
+    #fall { font-size: clamp(23px, 6vw, 38px); }
+    .highlights { grid-template-columns: 1fr; gap: 24px; }
+    .highlights img { display: none; }
+    .semester-courses h3 { font-size: clamp(32px, 10vw, 38.4px); line-height: 1.2; }
+}
+@media (max-width: 600px) {
+    .offerings { grid-template-columns: 1fr; gap: 22px; }
+    .offerings p { margin-top: 6px; }
+}
