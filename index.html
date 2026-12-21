@@ -87,6 +87,106 @@ gtag("config", "GT-NSKZVH4Z");
 <link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='fancyBox-css' href='wp-content/themes/salient/css/build/plugins/jquery.fancybox3d36.css?ver=3.3.1' type='text/css' media='all' />
 <link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='nectar-ocm-core-css' href='wp-content/themes/salient/css/build/off-canvas/core4283.css?ver=16.2.2' type='text/css' media='all' />
 
+<style id="semester-layout">
+#semester-timing-note {
+    padding-block: 24px 0 !important;
+}
+#semester-timing-note .bottom_margin_tablet_10pct {
+    margin-bottom: 0 !important;
+}
+#register {
+    clear: both;
+    scroll-margin-top: 110px;
+    max-width: 960px;
+    margin-inline: auto;
+    padding-block: clamp(24px, 3vw, 48px);
+}
+#registration-title {
+    font-size: clamp(30px, 3vw, 50px);
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 24px;
+}
+#registration-title::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    margin: 14px auto 0;
+    border-bottom: 2px solid #f0c456;
+}
+
+.semester-courses .nectar-highlighted-text em {
+    display: inline;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    overflow-wrap: anywhere;
+}
+.semester-courses .nectar-badge + .wpb_text_column {
+    /* Match the timing badge’s 1px line and 10px gap. */
+    padding-left: 11px !important;
+}
+@media (min-width: 1000px) {
+    /* Share course and divider rows through the theme's column wrappers. */
+    .semester-courses.vc_row > .row_col_wrap_12 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .semester-courses > .row_col_wrap_12 > .wpb_column,
+    .semester-courses > .row_col_wrap_12 > .wpb_column > .vc_column-inner,
+    .semester-courses > .row_col_wrap_12 > .wpb_column > .vc_column-inner > .wpb_wrapper {
+        display: grid !important;
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+        width: 100%;
+        align-items: start;
+    }
+}
+@media (max-width: 999px) {
+    #spring {
+        padding-bottom: 0 !important;
+    }
+    #spring > .row_col_wrap_12 > .wpb_column {
+        margin-bottom: 0 !important;
+    }
+    .semester-courses .vc_col-sm-6:first-child {
+        margin-bottom: 2rem !important;
+    }
+    .semester-courses.vc_row {
+        padding-block: 0 !important;
+    }
+    .semester-courses .wpb_column > .vc_column-inner {
+        padding-right: 0 !important;
+    }
+    .semester-courses .child_column {
+        width: 100% !important;
+    }
+}
+</style>
+<style id="mission-layout">
+#mission {
+    padding-bottom: 16px !important;
+}
+#mission > .row_col_wrap_12 > .wpb_column:first-child,
+#mission > .row_col_wrap_12 > .wpb_column:last-child {
+    display: none;
+}
+#mission > .row_col_wrap_12 > .wpb_column {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+#mission .nectar-split-heading[data-text-effect="none"] {
+    display: block;
+}
+#mission p {
+    text-align: left;
+    padding: 0;
+    margin: 0;
+}
+#mission p + p {
+    margin-top: 18px;
+}
+</style>
 </head><body class="home wp-singular page-template-default page page-id-337 wp-theme-salient material wpb-js-composer js-comp-ver-7.6 vc_responsive" data-footer-reveal="false" data-footer-reveal-shadow="none" data-header-format="default" data-body-border="off" data-boxed-style="" data-header-breakpoint="1050" data-dropdown-style="minimal" data-cae="easeOutQuart" data-cad="1500" data-megamenu-width="full-width" data-aie="none" data-ls="fancybox" data-apte="standard" data-hhun="1" data-fancy-form-rcs="1" data-form-style="minimal" data-form-submit="regular" data-is="minimal" data-button-style="rounded" data-user-account-button="false" data-flex-cols="true" data-col-gap="60px" data-header-inherit-rc="false" data-header-search="false" data-animated-anchors="true" data-ajax-transitions="false" data-full-width-header="true" data-slide-out-widget-area="true" data-slide-out-widget-area-style="fullscreen-inline-images" data-user-set-ocm="1" data-loading-animation="none" data-bg-header="true" data-responsive="1" data-ext-responsive="true" data-ext-padding="100" data-header-resize="0" data-header-color="custom" data-cart="false" data-remove-m-parallax="" data-remove-m-video-bgs="1" data-m-animate="1" data-force-header-trans-color="light" data-smooth-scrolling="0" data-permanent-transparent="false" >
 	
 	<script type="text/javascript">
@@ -147,7 +247,7 @@ gtag("config", "GT-NSKZVH4Z");
 							</div><!--/span_3-->
 
 			<div class="col span_9 col_last">
-									<div class="nectar-mobile-only mobile-header"><div class="inner"><ul id="menu-button-menu" class="sf-menu"><li id="menu-item-336" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-btn-style-button-animated_extra-color-gradient menu-item-336"><a href="https://www.zeffy.com/en-US/ticketing/siraaj-institute-fall-semester--2026"><span class="menu-title-text">Register</span></a></li>
+									<div class="nectar-mobile-only mobile-header"><div class="inner"><ul id="menu-button-menu" class="sf-menu"><li id="menu-item-336" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-btn-style-button-animated_extra-color-gradient menu-item-336"><a href="#register"><span class="menu-title-text">Register</span></a></li>
 </ul></div></div>
 													<div class="slide-out-widget-area-toggle mobile-icon fullscreen-inline-images" data-custom-color="false" data-icon-animation="simple-transform">
 						<div> <a href="#sidewidgetarea" role="button" aria-label="Navigation Menu" aria-expanded="false" class="closed">
@@ -157,7 +257,7 @@ gtag("config", "GT-NSKZVH4Z");
 				
 									<nav>
 													<ul class="sf-menu">
-								<li class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-btn-style-button-animated_extra-color-gradient menu-item-336"><a href="https://www.zeffy.com/en-US/ticketing/siraaj-institute-fall-semester--2026"><span class="menu-title-text">Register</span></a></li>
+								<li class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-btn-style-button-animated_extra-color-gradient menu-item-336"><a href="#register"><span class="menu-title-text">Register</span></a></li>
 <li id="menu-item-729" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-btn-style-button-border_accent-color menu-item-729"><a href="https://tinyurl.com/siraajdonate"><span class="menu-title-text">Donate</span></a></li>
 							</ul>
 													<ul class="buttons sf-menu" data-user-set-ocm="1">
@@ -217,11 +317,13 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
-				<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-15px badge-style-line" style="margin-bottom: 10px; margin-left: -25px;"><div class="nectar-badge__inner">Our Mission</div></div><div class="nectar-split-heading  font_size_2vw " data-align="default" data-m-align="inherit" data-text-effect="default" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 2vw; line-height: 2.2vw;"><h2 style=" color: #000000;">Education, Enlightenment, Engagement</h2></div><div id="fws_6a9c47b57f52b" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  right_padding_tablet_25pct right_padding_phone_0px"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
+				<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-15px badge-style-line" style="margin-bottom: 10px; margin-left: -25px;"><div class="nectar-badge__inner">Our Mission</div></div><div class="nectar-split-heading  font_size_2vw " data-align="default" data-m-align="inherit" data-text-effect="default" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 2vw; line-height: 2.2vw;"><h2 style=" color: #000000;">Education, Enlightenment, Engagement</h2></div><div id="fws_6a9c47b57f52b" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row  "  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column has-animation no-extra-padding el_spacing_0px inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-split-heading  font_size_1-1vw font_size_tablet_18px font_size_phone_16px font_line_height_1-7 " data-align="center" data-m-align="center" data-text-effect="none" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 1.1vw; line-height: 1.21vw;"><p >Through a part-time seminary at NoorOhio, Siraaj aims to provides Islamic education with a unified approach. Siraaj will provide intensive programs, curriculum development &amp; teacher training to promote sacred knowledge in Columbus.</p></div>
+			<div class="nectar-split-heading  font_size_1-1vw font_size_tablet_18px font_size_phone_16px font_line_height_1-7 " data-align="center" data-m-align="center" data-text-effect="none" data-animation-type="line-reveal-by-space" data-animation-delay="0" data-animation-offset="" data-m-rm-animation="" data-stagger="" data-custom-font-size="true" style="font-size: 1.1vw; line-height: 1.21vw;"><p>Siraaj Institute is an Islamic educational institute dedicated to making sacred knowledge accessible to all members of the greater Columbus community, including youth, college students, working professionals, and families.</p>
+                <p>Through our part-time seminary, educational intensives, seminars, and community programs, we provide opportunities for individuals at every stage of life to build a strong foundation in the Islamic sciences, deepen their understanding of Islam, and apply its teachings to their daily lives.</p>
+                <p>Our mission is to cultivate a community grounded in sacred knowledge, spiritual growth, and meaningful engagement with the world around us.</p></div>
 		</div> 
 	</div>
 	</div> 
@@ -326,7 +428,7 @@ gtag("config", "GT-NSKZVH4Z");
 		</div>
 	</div> 
 </div></div>
-		<div id="fall"  data-column-margin="none" data-midnight="dark" data-top-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_20pct bottom_padding_tablet_8pct bottom_padding_phone_0pct"  style="padding-top: calc(100vw * 0.04); padding-bottom: 0px; "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
+		<div id="spring"  data-column-margin="none" data-midnight="dark" data-top-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_20pct bottom_padding_tablet_8pct bottom_padding_phone_0pct"  style="padding-top: calc(100vw * 0.04); padding-bottom: 0px; "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
@@ -334,12 +436,12 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding el_spacing_0px inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-responsive-text font_size_max_50px font_size_desktop_3vw font_size_tablet_4vw font_size_phone_6vw font_line_height_1-2 nectar-link-underline-effect"><h1>Siraaj Fall Semester</h1>
+			<div class="nectar-responsive-text font_size_max_50px font_size_desktop_3vw font_size_tablet_4vw font_size_phone_6vw font_line_height_1-2 nectar-link-underline-effect"><h1 id="fall">Siraaj Spring Semester</h1>
 </div>
 		</div> 
 	</div>
 	</div> 
-</div></div><div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">September 8th - December 10th</div></div><div id="fws_6a9c47b5826c0" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
+</div></div><div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">January 12th - May 13th, 2027</div></div><div id="fws_6a9c47b5826c0" data-midnight="" data-column-margin="none" class="wpb_row vc_row-fluid vc_row inner_row"  style=""><div class="row-bg-wrap"> <div class="row-bg" ></div> </div><div class="row_col_wrap_12_inner col span_12  left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column no-extra-padding inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
@@ -352,7 +454,7 @@ gtag("config", "GT-NSKZVH4Z");
 		</div>
 	</div> 
 </div></div>
-		<div id="fws_6a9c47b58282d"  data-column-margin="none" data-midnight="dark" data-top-percent="2%" data-bottom-percent="0%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_3pct bottom_padding_tablet_8pct bottom_padding_phone_0px"  style="padding-top: calc(100vw * 0.02); padding-bottom: calc(100vw * 0.00); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
+		<div id="fws_6a9c47b58282d"  data-column-margin="none" data-midnight="dark" data-top-percent="2%" data-bottom-percent="0%"  class="semester-courses wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_3pct bottom_padding_tablet_8pct bottom_padding_phone_0px"  style="padding-top: calc(100vw * 0.02); padding-bottom: calc(100vw * 0.00); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-6 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
@@ -360,17 +462,17 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 vc_col-xs-10 wpb_column column_container vc_column_container col child_column has-animation padding-5-percent el_spacing_10px inherit_tablet inherit_phone "   data-padding-pos="right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Moments in Makkah</em></h2>
+			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Seerah: Mission of Madinah</em></h2>
 </div>
 <div class="wpb_text_column wpb_content_element " >
 	<div class="wpb_wrapper">
-		<p>Dive into the Seerah of Prophet Muhammad from his early life through the pivotal event of the Hijrah to Medina. Students will explore the profound impact of these formative years on the development of Islam, the challenges faced by the Prophet, and the foundations of early Islamic teachings.</p>
+		<p>An exploration of the life of the Prophet ﷺ following the Hijrah, focusing on the establishment of the Muslim community, the challenges it faced, and lessons in leadership, brotherhood, and community building.</p>
 	</div>
 </div>
 
 
 
-<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">Tuesday - 7PM</div></div>
+<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">TUESDAY - 7:00 PM</div></div>
 <div class="wpb_text_column wpb_content_element  vc_custom_1781315398098" >
 	<div class="wpb_wrapper">
 		<h5><span style="color: #f0c456;"><span style="font-weight: 400;"><u>SYLLABUS COMING SOON</u></span></span></h5>
@@ -395,17 +497,17 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 vc_col-xs-10 wpb_column column_container vc_column_container col child_column has-animation padding-5-percent el_spacing_10px inherit_tablet inherit_phone "   data-padding-pos="right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>American Minarets: history of islam in America </em></h2>
+			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>The Moral Compass: Islamic Ethics</em></h2>
 </div>
 <div class="wpb_text_column wpb_content_element " >
 	<div class="wpb_wrapper">
-		<p>This course explores the history of Islam in the United States, from the earliest Muslims to the present day. Students will learn about the key figures, communities, and movements that built American Muslim institutions over the decades. The class helps students understand the roots of Islam in this country and how past struggles and contributions continue to shape our identity today.</p>
+		<p>An introduction to Islamic principles and their application to modern careers and contemporary issues, including medicine, bioethics, business, and finance. The course will explore how Muslims can navigate professional and ethical challenges without compromising their faith.</p>
 	</div>
 </div>
 
 
 
-<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">Tuesday - 8PM</div></div>
+<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">TUESDAY - 8:00 PM</div></div>
 <div class="wpb_text_column wpb_content_element " >
 	<div class="wpb_wrapper">
 		<h5><span style="color: #f0c456;"><span style="font-weight: 400;"><u>SYLLABUS COMING SOON</u></span></span></h5>
@@ -430,17 +532,17 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 vc_col-xs-10 wpb_column column_container vc_column_container col child_column has-animation padding-5-percent el_spacing_10px inherit_tablet inherit_phone "   data-padding-pos="right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Origins of Fiqh</em></h2>
+			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Fiqh: Rulings of Rituals</em></h2>
 </div>
 <div class="wpb_text_column wpb_content_element " >
 	<div class="wpb_wrapper">
-		<p>Explore the historical development of Islamic jurisprudence, the methodologies employed by classical jurists, and the foundational principles of Usul al-Fiqh. This course provides a comprehensive overview of how Islamic legal theories and practices have evolved and are applied today.</p>
+		<p>A study of the Islamic rulings surrounding purification, prayer, fasting, zakat, and other acts of worship, with an emphasis on understanding and correctly practicing them in our daily lives.</p>
 	</div>
 </div>
 
 
 
-<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">Thursday - 7PM</div></div>
+<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">THURSDAY - 7:00 PM</div></div>
 <div class="wpb_text_column wpb_content_element  vc_custom_1765584566758" >
 	<div class="wpb_wrapper">
 		<h5><span style="color: #f0c456;"><span style="font-weight: 400;"><u>SYLLABUS COMING SOON</u></span></span></h5>
@@ -465,17 +567,17 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 vc_col-xs-10 wpb_column column_container vc_column_container col child_column has-animation padding-5-percent el_spacing_10px inherit_tablet inherit_phone "   data-padding-pos="right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Tafsir of Surah Kahf</em></h2>
+			<div class="nectar-highlighted-text font_size_2vw " data-style="full_text" data-exp="default" data-using-custom-color="true" data-animation-delay="false" data-color="#f0c456" data-color-gradient="#ffffff" style=""><h2><em>Echoes of the End: Signs of the Day of Judgement</em></h2>
 </div>
 <div class="wpb_text_column wpb_content_element " >
 	<div class="wpb_wrapper">
-		<p>A comprehensive study of the Surah Kahf, uncovering the deeper meanings and practical wisdom embedded in its central stories. Students will examine the stories of faith, wealth, knowledge, and authority, deriving essential lessons on spiritual steadfastness, critical discernment, and the preservation of conviction in a shifting world.</p>
+		<p>A study of the major and minor signs of the Day of Judgment, with an emphasis on what they mean for us today, how we should respond to the trials of our time, and how we can actively prepare for the Hereafter.</p>
 	</div>
 </div>
 
 
 
-<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">Thursday - 8PM</div></div>
+<div class="nectar-badge nectar-inherit-label nectar-display-block text-color-f0c456 line-width-1px badge-style-line" style="margin-top: 10px; margin-bottom: 0px; "><div class="nectar-badge__inner">THURSDAY - 8:00 PM</div></div>
 <div class="wpb_text_column wpb_content_element  vc_custom_1765584577220" >
 	<div class="wpb_wrapper">
 		<h5><span style="color: #f0c456;"><span style="font-weight: 400;"><u>SYLLABUS COMING SOON</u></span></span></h5>
@@ -493,32 +595,7 @@ gtag("config", "GT-NSKZVH4Z");
 		</div>
 	</div> 
 </div></div>
-		<div id="fws_6a9c47b5836b1"  data-column-margin="none" data-midnight="dark" data-top-percent="2%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_0px bottom_padding_tablet_8pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.02); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
-	<div  class="vc_col-sm-3 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				
-			</div> 
-		</div>
-	</div> 
-
-	<div  class="vc_col-sm-6 wpb_column column_container vc_column_container col padding-5-percent column_position_relative el_spacing_0px inherit_tablet no-extra-padding_phone "  data-border-radius="20px" data-padding-pos="left-right" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				
-			</div> 
-		</div>
-	</div> 
-
-	<div  class="vc_col-sm-3 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
-		<div class="vc_column-inner" >
-			<div class="wpb_wrapper">
-				
-			</div> 
-		</div>
-	</div> 
-</div></div>
-		<div id="fws_6a9c47b5838b2"  data-column-margin="none" data-midnight="dark" data-top-percent="2%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_0px bottom_padding_tablet_8pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.02); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
+		<div id="semester-timing-note"  data-column-margin="none" data-midnight="dark" data-top-percent="2%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex vc_row-o-content-middle  top_padding_tablet_8pct top_padding_phone_0px bottom_padding_tablet_8pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.02); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-3 wpb_column column_container vc_column_container col bottom_margin_tablet_10pct right_padding_desktop_15pct right_padding_phone_0px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
@@ -552,6 +629,19 @@ gtag("config", "GT-NSKZVH4Z");
 		</div>
 	</div> 
 </div></div>
+        <section id="register" aria-labelledby="registration-title">
+            <h2 id="registration-title">Spring 2027 Registration</h2>
+            <div>
+              <div data-zeffy-embed data-form-url="/embed/ticketing/siraaj-institute-spring-semester--2027"></div>
+              <div data-zeffy-embed-fallback style="display:none;">
+                <div style="position:relative;overflow:hidden;height:450px;width:100%;padding-top:450px;"><iframe title='Donation form powered by Zeffy' style='position: absolute; border: 0; top:0;left:0;bottom:0;right:0;width:100%;height:100%' data-zeffy-embed-src='https://www.zeffy.com/embed/ticketing/siraaj-institute-spring-semester--2027' allowpaymentrequest allowTransparency="true"></iframe></div>
+              </div>
+              <script
+                src="https://www.zeffy.com/embed/v2/zeffy-embed.js"
+                onerror="document.querySelectorAll('[data-zeffy-embed-fallback]').forEach(function(el){el.style.display='block';el.querySelectorAll('iframe[data-zeffy-embed-src]').forEach(function(f){f.src=f.getAttribute('data-zeffy-embed-src');});});">
+              </script>
+            </div>
+        </section>
 		<div id="instructors"  data-column-margin="default" data-midnight="dark" data-top-percent="4%" data-bottom-percent="4%"  class="wpb_row vc_row-fluid vc_row full-width-section vc_row-o-equal-height vc_row-flex"  style="padding-top: calc(100vw * 0.04); padding-bottom: calc(100vw * 0.04); "><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop"  style=""></div></div></div><div class="row_col_wrap_12 col span_12 dark left">
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
@@ -597,7 +687,7 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col child_column has-animation no-extra-padding inherit_tablet inherit_phone "   data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="fade-in-from-bottom" data-delay="0" >
 		<div class="vc_column-inner" >
 		<div class="wpb_wrapper">
-			<div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="accent-color" data-using-bg="true" data-style="arrow-animation" data-display="inline" data-alignment="left" data-text-color="custom" ><h4 style="color: #ffffff;"><span class="link_wrap" style="padding-top: 10px; padding-right: 40px; padding-bottom: 10px; padding-left: 40px;"><a  class="link_text" role="button" href="https://tinyurl.com/siraajsummer26"><span class="text">Register Now</span><svg class="next-arrow" aria-hidden="true" width="20px" height="25px" viewBox="0 0 50 80" xml:space="preserve">
+			<div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="accent-color" data-using-bg="true" data-style="arrow-animation" data-display="inline" data-alignment="left" data-text-color="custom" ><h4 style="color: #ffffff;"><span class="link_wrap" style="padding-top: 10px; padding-right: 40px; padding-bottom: 10px; padding-left: 40px;"><a  class="link_text" role="button" href="#register"><span class="text">Register Now</span><svg class="next-arrow" aria-hidden="true" width="20px" height="25px" viewBox="0 0 50 80" xml:space="preserve">
   <polyline stroke="#ffffff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" points="0, 0 45, 40 0, 80"/>
   </svg>  <span class="line"  style="background-color: #ffffff;"></span> </a></span></h4></div>
 		</div> 
@@ -727,7 +817,7 @@ gtag("config", "GT-NSKZVH4Z");
 	<div  class="vc_col-sm-6 wpb_column column_container vc_column_container col centered-text no-extra-padding el_spacing_0px top_margin_tablet_10px bottom_margin_tablet_10px inherit_tablet inherit_phone "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
 		<div class="vc_column-inner" >
 			<div class="wpb_wrapper">
-				<div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="https://tinyurl.com/siraajsummer26">Register Now</a></span></h6></div><div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="privacy-policy/index.html">Privacy Policy</a></span></h6></div><div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="terms-conditions/index.html">Terms &amp; Conditions</a></span></h6></div>
+				<div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="#register">Register Now</a></span></h6></div><div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="privacy-policy/index.html">Privacy Policy</a></span></h6></div><div class="nectar-cta  alignment_tablet_default alignment_phone_default display_tablet_inherit display_phone_inherit " data-color="default" data-using-bg="false" data-display="inline" data-style="underline" data-alignment="center" data-text-color="std" ><h6> <span class="link_wrap" style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px;"><a  class="link_text"  role="button" href="terms-conditions/index.html">Terms &amp; Conditions</a></span></h6></div>
 			</div> 
 		</div>
 	</div> 
@@ -794,7 +884,7 @@ gtag("config", "GT-NSKZVH4Z");
 <li id="menu-item-501" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-501"><a href="#mission">Our Mission</a></li>
 <li id="menu-item-555" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-555"><a href="#study">Program of Study</a></li>
 <li id="menu-item-503" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-503"><a href="#instructors">Instructors</a></li>
-<li id="menu-item-504" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-504"><a href="#fall">Fall Semester</a></li>
+<li id="menu-item-504" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-504"><a href="#spring">Spring Semester</a></li>
 <li id="menu-item-505" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-505"><a href="#volunteer">Volunteer</a></li>
 
 						</ul>
